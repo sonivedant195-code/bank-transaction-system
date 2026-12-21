@@ -2,8 +2,7 @@ const userModel = require("../models/user.model")
 const jwt = require("jsonwebtoken")
 const emailService = require("../services/email.service")
 const tokenBlackListModel = require("../models/blackList.model")
-console.log(require.resolve("../models/blackList.model"))
-console.log(tokenBlackListModel, typeof tokenBlackListModel.create)
+
 /**   user register controller
  *    POST  /api/auth/register
  */
